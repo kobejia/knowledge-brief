@@ -100,5 +100,11 @@
     "topic": "RRF 怎样合并关键词和向量检索的结果？",
     "summary": "用双路排名算例说明 RRF 如何累加名次贡献，并指出原始分差、候选身份和融合路数对结果的影响。固定问题集与输出数量，核对融合后的相关性、证据覆盖和延迟。",
     "output_dir": "hybrid-search-rrf-ranking"
+  },
+  {
+    "date": "2026-11-23",
+    "topic": "切块后每段都失去上下文，Late Chunking 怎么补回来？",
+    "summary": "解释 Late Chunking 如何先编码长文本、再按块边界汇总 token 向量，使可单独检索的小块保留文档上下文。结合普通分块与上下文补写的差异，以及长上下文窗口和无关背景的限制，提出按问题类型验证检索收益与索引成本。",
+    "output_dir": "late-chunking-contextual-embeddings"
   }
 ]
