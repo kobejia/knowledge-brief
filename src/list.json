@@ -106,5 +106,11 @@
     "topic": "切块后每段都失去上下文，Late Chunking 怎么补回来？",
     "summary": "解释 Late Chunking 如何先编码长文本、再按块边界汇总 token 向量，使可单独检索的小块保留文档上下文。结合普通分块与上下文补写的差异，以及长上下文窗口和无关背景的限制，提出按问题类型验证检索收益与索引成本。",
     "output_dir": "late-chunking-contextual-embeddings"
+  },
+  {
+    "date": "2026-11-26",
+    "topic": "Prompt Caching 怎样才能真的省钱？",
+    "summary": "说明 Prompt Caching 复用已处理的提示前缀状态而非回答结果，结合前缀布局、缓存有效期和写入读取价格推导复用次数的盈亏。提出用真实读写 token、命中率、成本与延迟评估缓存是否适合具体流量。",
+    "output_dir": "prompt-cache-prefix-reuse"
   }
 ]
