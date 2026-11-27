@@ -112,5 +112,11 @@
     "topic": "Prompt Caching 怎样才能真的省钱？",
     "summary": "说明 Prompt Caching 复用已处理的提示前缀状态而非回答结果，结合前缀布局、缓存有效期和写入读取价格推导复用次数的盈亏。提出用真实读写 token、命中率、成本与延迟评估缓存是否适合具体流量。",
     "output_dir": "prompt-cache-prefix-reuse"
+  },
+  {
+    "date": "2026-11-27",
+    "topic": "INT4 量化为何省显存，却不保证等比例提速？",
+    "summary": "用参数量和位宽估算原始权重占用，并拆开权重、KV 缓存与运行时内存。对比 GPTQ 与 AWQ 的误差控制思路，结合批量和推理内核说明 INT4 的性能收益取决于实际瓶颈，并给出同条件质量、延迟和显存验收流程。",
+    "output_dir": "llm-int4-weight-quantization"
   }
 ]
