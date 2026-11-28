@@ -118,5 +118,11 @@
     "topic": "INT4 量化为何省显存，却不保证等比例提速？",
     "summary": "用参数量和位宽估算原始权重占用，并拆开权重、KV 缓存与运行时内存。对比 GPTQ 与 AWQ 的误差控制思路，结合批量和推理内核说明 INT4 的性能收益取决于实际瓶颈，并给出同条件质量、延迟和显存验收流程。",
     "output_dir": "llm-int4-weight-quantization"
+  },
+  {
+    "date": "2026-11-28",
+    "topic": "MCP Server 收到有效 Token，为什么仍不能直接拿去调第三方 API？",
+    "summary": "区分客户端到 MCP Server 与 MCP Server 到第三方 API 的两段 OAuth 授权，说明受众校验、禁止令牌透传及上游令牌按用户绑定的必要性。进一步区分令牌透传与 OAuth 代理的混淆代理风险，并给出可执行的验收检查项。",
+    "output_dir": "mcp-oauth-token-audience-security"
   }
 ]
