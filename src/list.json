@@ -130,5 +130,11 @@
     "topic": "AI 列出的依赖名不存在，就能判定它会造成供应链攻击吗？",
     "summary": "区分依赖名幻觉的测量误差、名称注册和实际安装造成供应链风险的条件。结合 ASE 2026 研究，提出先排除标准库及模块名映射误判，再以注册表信息、任务适用性和 provenance 核验依赖的流程。",
     "output_dir": "llm-package-hallucination-risk-checks"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Agent 说环境装好了，为什么训练入口仍跑不起来？",
+    "summary": "结合 ResearchEnvBench 的运行验证阶梯，区分静态依赖、CPU 入口、CUDA 对齐、单 GPU 与 DDP 的就绪证据，并解释 Agent 完成声明如何与隐藏探针对照。提出按目标能力分层、在干净环境执行真实入口并冻结可复核结果的 Harness 验收流程。",
+    "output_dir": "agent-environment-runtime-readiness"
   }
 ]
