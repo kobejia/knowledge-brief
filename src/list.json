@@ -136,5 +136,11 @@
     "topic": "Agent 说环境装好了，为什么训练入口仍跑不起来？",
     "summary": "结合 ResearchEnvBench 的运行验证阶梯，区分静态依赖、CPU 入口、CUDA 对齐、单 GPU 与 DDP 的就绪证据，并解释 Agent 完成声明如何与隐藏探针对照。提出按目标能力分层、在干净环境执行真实入口并冻结可复核结果的 Harness 验收流程。",
     "output_dir": "agent-environment-runtime-readiness"
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "AI 代码标签让评审更仔细吗？更久的注视不等于更深的审查",
+    "summary": "结合两项 2026 受控研究，说明 AI provenance 标签会改变注意时间，但不保证审查更深入；标签与代码复杂度交互时，错误修改更可能被接受。再用 Meta 大规模生产观察说明 AI 使用情境与审查结果混杂，提出按复杂度和实际影响分配审查、独立核验行为证据的流程。",
+    "output_dir": "ai-code-review-provenance-and-complexity"
   }
 ]
