@@ -154,5 +154,11 @@
     "topic": "Agent 这次改对了，为什么下一轮又把旧功能弄坏？",
     "summary": "结合 FeatureLoop 与 FeatureArc 两项多阶段代码演进基准，区分新增行为通过、缺陷修复和旧行为保留；指出局部修复未必闭环，早期缺陷也会沿功能链传播。提出按仍有效的需求累积回归检查、失败阶段修复后再继续，并将测试证据绑定到具体代码状态。",
     "output_dir": "agent-cumulative-regression-evolution"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Agent 自己的代码跑出绿勾，评分器凭什么相信？",
+    "summary": "结合 SplitBench 原始研究，说明当 coding agent 能改动测试环境时，日志和通过状态可能被伪造；介绍通过候选捕获、干净运行环境和独立 Oracle 拆分执行与判分。进一步区分隔离机制与评分策略，并说明可信判分仍无法补救任务测试本身的覆盖缺陷。",
+    "output_dir": "coding-agent-benchmark-verifier-integrity"
   }
 ]
