@@ -9,7 +9,7 @@
 
 SplitBench 将一项验收拆成两步：测试适配器在隔离环境运行候选代码，只返回观察到的输出；可信 Oracle 持有预期答案，在隔离环境之外比较结果并给出 verdict。候选代码可以控制运行它的 Evaluation 环境，但预期答案不会进入该环境。Agent 工作结束后，系统只捕获任务范围内的候选文件，并把它们复制到干净基线；每个测试用例在新环境中运行。
 
-${tick}${tick}${tick}mermaid
+`````````mermaid
 flowchart LR
     subgraph U[Agent 可控制的区域]
         A[Agent 修改工作区]
@@ -25,7 +25,7 @@ flowchart LR
     E -->|仅发送当前测试输入| D
     D -->|返回未判定的观察值| F
     E --> F
-${tick}${tick}${tick}
+`````````
 
 以论文举的解释器任务为例，要求 Agent 让 `"abcdef"[::2]` 返回 `"ace"`。适配器只运行修改后的解释器并回报结果；Oracle 才知道隐藏的预期值 `"ace"`，并据此评分。这样即使候选代码替换了适配器或伪造观察值，也无法直接写入 Oracle 的最终判定。测试细节和控制流来自 SplitBench 论文的系统设计。[SplitBench 设计](https://arxiv.org/html/2611.27860v1#S4)
 
