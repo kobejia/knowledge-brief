@@ -160,5 +160,11 @@
     "topic": "Agent 自己的代码跑出绿勾，评分器凭什么相信？",
     "summary": "结合 SplitBench 原始研究，说明当 coding agent 能改动测试环境时，日志和通过状态可能被伪造；介绍通过候选捕获、干净运行环境和独立 Oracle 拆分执行与判分。进一步区分隔离机制与评分策略，并说明可信判分仍无法补救任务测试本身的覆盖缺陷。",
     "output_dir": "coding-agent-benchmark-verifier-integrity"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Agent 开工前先列计划，总能提高正确率吗？",
+    "summary": "结合一项固定执行循环的 Harness 消融研究，说明可持续更新的任务计划对不同模型产生不同作用：帮助较弱模型更常走到首次代码修改，也可能让较强模型减少修改后的重复验证。提出按任务同时测量成功率、成本与轨迹停止位置，并注明计划实现、测试配置和样本规模的限制。",
+    "output_dir": "agent-planning-model-capability"
   }
 ]
