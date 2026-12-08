@@ -178,5 +178,11 @@
     "topic": "Coding Agent 一次任务很慢，先看模型还是工具？",
     "summary": "结合 TraceLab 对 Claude Code 与 Codex 的真实会话追踪，说明请求总时长中工具执行约占六成，少数慢工具调用形成显著长尾；区分请求响应与用户间隔，提出按模型、工具类别和分位数拆解计时后再优化，并注明样本和外推限制。",
     "output_dir": "coding-agent-latency-bottlenecks"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "Agent 显示“等待审批”，副作用真的停下来了吗？",
+    "summary": "结合一项针对六类开源 Agent 框架的预印本研究，区分用户授权与运行时屏障：并行兄弟分支可能在审批等待时提交副作用，恢复、取消和超时也需检查迟到或重复执行。说明模型驱动触发实验并非生产事故率，提出围绕真实副作用出口的集成验收，并注明完整中介前提和版本快照限制。",
+    "output_dir": "agent-stop-control-enforcement"
   }
 ]
