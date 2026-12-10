@@ -190,5 +190,11 @@
     "topic": "让模型自己搭一个 Coding Harness，怎么测它真的搭对了？",
     "summary": "结合 Doc2Harness 研究，介绍先构建并冻结候选 Harness、再用脚本化 Mock Model 在独立容器黑盒验收的两阶段方法；正向控制用来排除工具没工作造成的空通过。说明 19 个模型的总分和类别名次并不等价，并注明预印本只测单次构建、当前公开测试集只是全文 328 个用例的一部分。",
     "output_dir": "doc2harness-evaluation"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "给代码 Agent 一张“谁调用谁”的地图，能让它更稳定地找到代码吗？",
+    "summary": "CodeAnchor 研究显示，给代码搜索结果附上轻量调用和继承关系，可小幅提升单一 Codex 风格 Agent 的函数定位，并降低重复运行波动；但链接过密会在枢纽较多的大仓库造成检索干扰。论文仅验证 Python 仓库的定位任务，未证明端到端修复收益。",
+    "output_dir": "static-structure-for-code-agents"
   }
 ]
