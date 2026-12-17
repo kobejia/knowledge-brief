@@ -232,5 +232,11 @@
     "topic": "科学 Agent 能跑完分析，为什么还不能算可靠的研究搭档？",
     "summary": "SciWorkBench 对跨学科实验工作流的评测显示，科学 Agent 的结果取决于模型、Harness 和学科任务的组合，常见失败出现在方法与数据不匹配、多模态证据整合及科学自我纠错。提出围绕数据、处理步骤、产物和证据链设计验收，同时说明基准评分与真实科研成功率之间的限制。",
     "output_dir": "scientific-agent-workflow-evaluation"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "RAG 找到了更多文档，为什么答案可能更差？",
+    "summary": "多文档对照研究显示，输入长度和关键证据位置相近时，更多相似干扰文档仍可能降低问答表现。结合 RagChecker 区分证据召回与生成使用，提出固定问题和候选、比较文档数量与顺序并逐题核查的办法。",
+    "output_dir": "rag-multiple-document-interference"
   }
 ]
