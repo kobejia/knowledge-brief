@@ -244,5 +244,11 @@
     "topic": "企业知识更新，应该微调模型还是检索文档？",
     "summary": "对照继续预训练、监督微调与 RAG 的事实注入研究，说明微调对新事实的学习和覆盖受样例设计影响，检索效果也依赖证据可达性。提出用带版本的留出问题比较基础模型、检索与微调组合，并复测知识更新后的旧答案。",
     "output_dir": "knowledge-updates-finetuning-or-rag"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "MoE 每个 token 只激活少量参数，为什么部署仍要大量显存？",
+    "summary": "区分总参数决定的权重存储与每 token 激活参数对应的计算范围，用 DeepSeek-V3 参数量示意容量估算。结合专家并行说明路由负载、通信和 KV 缓存对部署的影响，并给出同条件验收指标。",
+    "output_dir": "moe-active-parameters-memory"
   }
 ]
