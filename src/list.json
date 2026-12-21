@@ -250,5 +250,11 @@
     "topic": "MoE 每个 token 只激活少量参数，为什么部署仍要大量显存？",
     "summary": "区分总参数决定的权重存储与每 token 激活参数对应的计算范围，用 DeepSeek-V3 参数量示意容量估算。结合专家并行说明路由负载、通信和 KV 缓存对部署的影响，并给出同条件验收指标。",
     "output_dir": "moe-active-parameters-memory"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "强化学习后模型想得更长，怎样判断它真的学会了推理？",
+    "summary": "结合 DeepSeekMath 与 Dr. GRPO 研究，解释逐回答长度和组内奖励标准差归一化如何改变训练权重，并说明所测数学任务中的长度变化。提出在相同基础模型和预算下，同时核对留出正确率、正确与错误回答长度及训练损失实现。",
+    "output_dir": "grpo-length-normalization-bias"
   }
 ]
