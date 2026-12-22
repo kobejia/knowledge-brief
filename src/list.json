@@ -256,5 +256,11 @@
     "topic": "强化学习后模型想得更长，怎样判断它真的学会了推理？",
     "summary": "结合 DeepSeekMath 与 Dr. GRPO 研究，解释逐回答长度和组内奖励标准差归一化如何改变训练权重，并说明所测数学任务中的长度变化。提出在相同基础模型和预算下，同时核对留出正确率、正确与错误回答长度及训练损失实现。",
     "output_dir": "grpo-length-normalization-bias"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "电脑 Agent 明明看见了按钮，为什么还是点错？",
+    "summary": "结合 ScreenSpot-Pro、MVP 和 OSWorld，区分界面理解、坐标定位与任务完成。说明多视图预测和坐标聚类如何改善定位，并提出同时检查定位准确率、耗时与最终产物的验收方法。",
+    "output_dir": "gui-grounding-multiple-views"
   }
 ]
