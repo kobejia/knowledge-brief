@@ -262,5 +262,11 @@
     "topic": "电脑 Agent 明明看见了按钮，为什么还是点错？",
     "summary": "结合 ScreenSpot-Pro、MVP 和 OSWorld，区分界面理解、坐标定位与任务完成。说明多视图预测和坐标聚类如何改善定位，并提出同时检查定位准确率、耗时与最终产物的验收方法。",
     "output_dir": "gui-grounding-multiple-views"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "代码模型刷题分数很高，怎样判断它会做新题？",
+    "summary": "结合 LiveCodeBench 说明按题目发布日期和模型截止时间划分评测窗口的方法，解释成绩下降为何只能提示潜在污染。提出在共同新题上按平台和难度报告成绩，并记录模型版本与工具权限。",
+    "output_dir": "livecodebench-temporal-evaluation"
   }
 ]
