@@ -268,5 +268,11 @@
     "topic": "代码模型刷题分数很高，怎样判断它会做新题？",
     "summary": "结合 LiveCodeBench 说明按题目发布日期和模型截止时间划分评测窗口的方法，解释成绩下降为何只能提示潜在污染。提出在共同新题上按平台和难度报告成绩，并记录模型版本与工具权限。",
     "output_dir": "livecodebench-temporal-evaluation"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "给代码 Agent 写了 AGENTS.md，怎样知道它真的有用？",
+    "summary": "对照多项仓库说明文件研究，说明指令会改变探索与测试行为，完成率和效率收益取决于任务与说明来源。提出固定代码起点，对无说明、现有说明和精简说明配对评估的方法。",
+    "output_dir": "agents-md-effectiveness"
   }
 ]
